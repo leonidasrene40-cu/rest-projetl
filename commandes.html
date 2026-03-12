@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Commandes - BurgerLeo</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">
+      <i class="fa-solid fa-fire-flame-curved"></i>
+      <span>Burger<em>Leo</em></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="commandes.html" class="active">Commandes</a></li>
+      <li><a href="boissons.html">Boissons</a></li>
+      <li><a href="combos.html">Combos</a></li>
+      <li><a href="promos.html">Promos</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-outline-nav"><i class="fa-regular fa-circle-user"></i> Mon compte</button>
+      <a href="commandes.html"><button class="btn-cta-nav"><i class="fa-solid fa-bag-shopping"></i> Commander</button></a>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('img/img-burger.jpeg')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="page-eyebrow">
+        <i class="fa-solid fa-utensils"></i>
+        Notre Sélection
+      </div>
+      <h1>Nos Commandes</h1>
+      <p>Découvrez une large gamme de plats savoureux</p>
+    </div>
+  </div>
+
+  <section class="menu-section">
+    <div class="menu-tabs">
+      <button class="tab-btn active" data-tab="burgers">
+        <i class="fa-solid fa-burger"></i> Burgers
+      </button>
+      <button class="tab-btn" data-tab="sides">
+        <i class="fa-solid fa-bowl-food"></i> Accompagnements
+      </button>
+      <button class="tab-btn" data-tab="grillades">
+        <i class="fa-solid fa-fire"></i> Grillades
+      </button>
+    </div>
+
+    <div class="menu-grid">
+      <!-- BURGERS -->
+      <div class="menu-card" data-category="burgers">
+        <div class="menu-card-img">
+          <img src="../img/img-burger.jpeg" alt="Burger Signature">
+          <span class="menu-badge bestseller"><i class="fa-solid fa-star"></i> Bestseller</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Burger Signature</h3>
+            <span class="menu-price">2,500 HTG</span>
+          </div>
+          <p>Notre classique incontournable avec steak haché maison, fromage fondant et sauce spéciale.</p>
+          <div class="menu-card-footer">
+            <span class="menu-tag"><i class="fa-solid fa-flame"></i> Populaire</span>
+            <button class="btn-add"><i class="fa-solid fa-plus"></i> Ajouter</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="burgers">
+        <div class="menu-card-img">
+          <img src="../img/img-poulet.jpeg" alt="Burger Poulet">
+          <span class="menu-badge new"><i class="fa-solid fa-spark"></i> Nouveau</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Poulet Croustillant</h3>
+            <span class="menu-price">2,300 HTG</span>
+          </div>
+          <p>Filet de poulet frit croustillant, coleslaw frais et sauce mayo épicée.</p>
+          <div class="menu-card-footer">
+            <span class="menu-tag"><i class="fa-solid fa-chicken"></i> Volaille</span>
+            <button class="btn-add"><i class="fa-solid fa-plus"></i> Ajouter</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="burgers">
+        <div class="menu-card-img">
+          <img src="img/img-poisson.jpeg" alt="Fish Burger">
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Fish Burger</h3>
+            <span class="menu-price">2,200 HTG</span>
+          </div>
+          <p>Filet de poisson grillé, avocat frais et sauce tartare maison.</p>
+          <div class="menu-card-footer">
+            <span class="menu-tag"><i class="fa-solid fa-fish"></i> Poisson</span>
+            <button class="btn-add"><i class="fa-solid fa-plus"></i> Ajouter</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="burgers">
+        <div class="menu-card-img">
+          <img src="img/img-seafood.jpeg" alt="Burger Fruits de Mer">
+          <span class="menu-badge local"><i class="fa-solid fa-leaf"></i> Local</span>
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Fruits de Mer</h3>
+            <span class="menu-price">3,200 HTG</span>
+          </div>
+          <p>Mélange gourmand de crevettes, poulpe et sauce crémeuse.</p>
+          <div class="menu-card-footer">
+            <span class="menu-tag"><i class="fa-solid fa-water"></i> Premium</span>
+            <button class="btn-add"><i class="fa-solid fa-plus"></i> Ajouter</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDES -->
+      <div class="menu-card" data-category="sides">
+        <div class="menu-card-img">
+          <img src="img/img-bowl.jpeg" alt="Frites Maison">
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Frites Maison</h3>
+            <span class="menu-price">600 HTG</span>
+          </div>
+          <p>Frites croustillantes dorées à la perfection.</p>
+          <div class="menu-card-footer">
+            <span class="menu-tag"><i class="fa-solid fa-heart"></i> Classique</span>
+            <button class="btn-add"><i class="fa-solid fa-plus"></i> Ajouter</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- GRILLADES -->
+      <div class="menu-card" data-category="grillades">
+        <div class="menu-card-img">
+          <img src="img/img-grillades.jpeg" alt="Brochettes Mixtes">
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Brochettes Mixtes</h3>
+            <span class="menu-price">2,800 HTG</span>
+          </div>
+          <p>Viande, volaille et légumes grillés, sauce BBQ.</p>
+          <div class="menu-card-footer">
+            <span class="menu-tag"><i class="fa-solid fa-fire"></i> Grillade</span>
+            <button class="btn-add"><i class="fa-solid fa-plus"></i> Ajouter</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="grillades">
+        <div class="menu-card-img">
+          <img src="img/img-egusi.jpeg" alt="Plat du Jour">
+        </div>
+        <div class="menu-card-body">
+          <div class="menu-card-top">
+            <h3>Spécialité du Chef</h3>
+            <span class="menu-price">2,600 HTG</span>
+          </div>
+          <p>Préparation secrète du chef, changée chaque jour.</p>
+          <div class="menu-card-footer">
+            <span class="menu-tag"><i class="fa-solid fa-star"></i> Secret</span>
+            <button class="btn-add"><i class="fa-solid fa-plus"></i> Ajouter</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <i class="fa-solid fa-fire-flame-curved"></i>
+        <span>Burger<em>Leo</em></span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="commandes.html">Carte</a></li>
+        <li><a href="promos.html">Offres</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>&copy; 2026 BurgerLeo. Tous droits réservés.</p>
+      <p>Conçu avec <i class="fa-solid fa-heart"></i> pour les amoureux du burger.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

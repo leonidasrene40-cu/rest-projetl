@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promos - BurgerLeo</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">
+      <i class="fa-solid fa-fire-flame-curved"></i>
+      <span>Burger<em>Leo</em></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="commandes.html">Commandes</a></li>
+      <li><a href="boissons.html">Boissons</a></li>
+      <li><a href="combos.html">Combos</a></li>
+      <li><a href="promos.html" class="active">Promos</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-outline-nav"><i class="fa-regular fa-circle-user"></i> Mon compte</button>
+      <a href="commandes.html"><button class="btn-cta-nav"><i class="fa-solid fa-bag-shopping"></i> Commander</button></a>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('img/img-grillades.jpeg')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="page-eyebrow">
+        <i class="fa-solid fa-tag"></i>
+        Offres Limitées
+      </div>
+      <h1>Nos Promotions</h1>
+      <p>Des réductions exclusives cette semaine</p>
+    </div>
+  </div>
+
+  <section class="promos-section">
+    
+    <div class="promos-grid">
+      
+      <div class="promo-big-card">
+        <div class="promo-big-img">
+          <img src="img/img-burger.jpeg" alt="Promo Burger">
+          <div class="promo-discount-badge">-30%</div>
+        </div>
+        <div class="promo-big-body">
+          <span class="promo-cat-label"><i class="fa-solid fa-star"></i> Spéciale</span>
+          <h3>Burger Signature</h3>
+          <p>Cette semaine, nos burgers préférés en promotion. N'attendez pas, offre limitée !</p>
+          <div class="promo-countdown">
+            <i class="fa-solid fa-hourglass-end"></i>
+            Jusqu'à dimanche 23h59
+          </div>
+          <div class="promo-big-price-row">
+            <div>
+              <span style="text-decoration: line-through; color: #999;">2,500 HTG</span>
+              <h3 style="color: var(--rouge); margin: 0;">1,750 HTG</h3>
+            </div>
+            <button class="btn-add"><i class="fa-solid fa-flash"></i> Profiter</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="promo-big-card">
+        <div class="promo-big-img">
+          <img src="img/bois-sodas.jpeg" alt="Promo Boissons">
+          <div class="promo-discount-badge">-20%</div>
+        </div>
+        <div class="promo-big-body">
+          <span class="promo-cat-label"><i class="fa-solid fa-droplet"></i> Boissons</span>
+          <h3>Toutes les Boissons</h3>
+          <p>Rafraîchissez-vous avec nos boissons à prix réduit. Sodas, jus et smoothies en promo.</p>
+          <div class="promo-countdown">
+            <i class="fa-solid fa-hourglass-end"></i>
+            Jusqu'à vendredi 20h00
+          </div>
+          <div class="promo-big-price-row">
+            <div>
+              <span style="text-decoration: line-through; color: #999;">150-400 HTG</span>
+              <h3 style="color: var(--rouge); margin: 0;">À partir de 120 HTG</h3>
+            </div>
+            <button class="btn-add"><i class="fa-solid fa-flash"></i> Profiter</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <h2 style="text-align: center; margin: 40px 0 30px; font-family: var(--font-display); font-size: clamp(1.6rem, 4vw, 2.5rem);">Offres du Jour</h2>
+
+    <div class="promo-small-grid">
+      
+      <div class="promo-small-card">
+        <div class="promo-small-img">
+          <img src="img/img-poulet.jpeg" alt="Mercredi">
+          <span class="promo-day-badge">MERCREDI</span>
+        </div>
+        <div class="promo-small-body">
+          <h4>Poulet -25%</h4>
+          <p>Tous nos burgers poulet en réduction toute la journée</p>
+          <div class="promo-small-price">
+            <span style="text-decoration: line-through; color: #999; font-size: 0.8rem;">2,300 HTG</span>
+            <strong style="color: var(--rouge);">1,725 HTG</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="promo-small-card">
+        <div class="promo-small-img">
+          <img src="img/img-bowl.jpeg" alt="Jeudi">
+          <span class="promo-day-badge">JEUDI</span>
+        </div>
+        <div class="promo-small-body">
+          <h4>Accompagnements</h4>
+          <p>Frites + sauce offertes avec tout burger</p>
+          <div class="promo-small-price">
+            <strong style="color: var(--rouge);">Offre Gratuite</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="promo-small-card">
+        <div class="promo-small-img">
+          <img src="img/img-seafood.jpeg" alt="Vendredi">
+          <span class="promo-day-badge">VENDREDI</span>
+        </div>
+        <div class="promo-small-body">
+          <h4>Fruits de Mer</h4>
+          <p>Burger Fruits de Mer + boisson à -35%</p>
+          <div class="promo-small-price">
+            <span style="text-decoration: line-through; color: #999; font-size: 0.8rem;">3,200 HTG</span>
+            <strong style="color: var(--rouge);">2,080 HTG</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="promo-small-card">
+        <div class="promo-small-img">
+          <img src="img/img-grillades.jpeg" alt="Week-end">
+          <span class="promo-day-badge">W-END</span>
+        </div>
+        <div class="promo-small-body">
+          <h4>Happy Hour</h4>
+          <p>Promotions spéciales le week-end après 20h</p>
+          <div class="promo-small-price">
+            <strong style="color: var(--rouge);">Jusqu'à -40%</strong>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <i class="fa-solid fa-fire-flame-curved"></i>
+        <span>Burger<em>Leo</em></span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="commandes.html">Carte</a></li>
+        <li><a href="promos.html">Offres</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>&copy; 2026 BurgerLeo. Tous droits réservés.</p>
+      <p>Conçu avec <i class="fa-solid fa-heart"></i> pour les amoureux du burger.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

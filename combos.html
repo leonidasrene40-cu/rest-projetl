@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Combos - BurgerLeo</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">
+      <i class="fa-solid fa-fire-flame-curved"></i>
+      <span>Burger<em>Leo</em></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="commandes.html">Commandes</a></li>
+      <li><a href="boissons.html">Boissons</a></li>
+      <li><a href="combos.html" class="active">Combos</a></li>
+      <li><a href="promos.html">Promos</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-outline-nav"><i class="fa-regular fa-circle-user"></i> Mon compte</button>
+      <a href="commandes.html"><button class="btn-cta-nav"><i class="fa-solid fa-bag-shopping"></i> Commander</button></a>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('img/img-burger.jpeg')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="page-eyebrow">
+        <i class="fa-solid fa-gift"></i>
+        Offres Spéciales
+      </div>
+      <h1>Nos Combos</h1>
+      <p>Économisez en prenant nos combos avantage</p>
+    </div>
+  </div>
+
+  <section class="combos-section">
+    <div class="combos-intro">
+      <h2>Combos Irrésistibles</h2>
+      <p>Nos meilleures associations à prix réduit. Burger + Boisson + Accompagnement</p>
+    </div>
+
+    <div class="combos-grid">
+      
+      <div class="combo-card featured">
+        <div class="combo-img-wrap">
+          <img src="img/img-burger.jpeg" alt="Combo Signature">
+          <span class="combo-ribbon"><i class="fa-solid fa-bolt"></i> Flash</span>
+        </div>
+        <div class="combo-body">
+          <h3>Combo Signature</h3>
+          <p>Notre classique complet pour une expérience burger totale</p>
+          <ul class="combo-includes">
+            <li><i class="fa-solid fa-check"></i> 1 Burger Signature</li>
+            <li><i class="fa-solid fa-check"></i> Frites Maison</li>
+            <li><i class="fa-solid fa-check"></i> Boisson 33cl</li>
+          </ul>
+          <div class="combo-price-row">
+            <div>
+              <span class="combo-old-price">3,200 HTG</span>
+              <span class="combo-price">2,850 HTG</span>
+            </div>
+            <button class="btn-add"><i class="fa-solid fa-plus"></i> Commander</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="combo-card">
+        <div class="combo-img-wrap">
+          <img src="img/img-poulet.jpeg" alt="Combo Poulet">
+        </div>
+        <div class="combo-body">
+          <h3>Combo Poulet</h3>
+          <p>Filet de poulet croustillant avec ses accompagnements</p>
+          <ul class="combo-includes">
+            <li><i class="fa-solid fa-check"></i> 1 Poulet Croustillant</li>
+            <li><i class="fa-solid fa-check"></i> Frites Maison</li>
+            <li><i class="fa-solid fa-check"></i> Jus Naturel</li>
+          </ul>
+          <div class="combo-price-row">
+            <div>
+              <span class="combo-old-price">2,950 HTG</span>
+              <span class="combo-price">2,600 HTG</span>
+            </div>
+            <button class="btn-add"><i class="fa-solid fa-plus"></i> Commander</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="combo-card">
+        <div class="combo-img-wrap">
+          <img src="img/img-seafood.jpeg" alt="Combo Fruits de Mer">
+        </div>
+        <div class="combo-body">
+          <h3>Combo Premium</h3>
+          <p>Notre sélection la plus riche en saveurs marines</p>
+          <ul class="combo-includes">
+            <li><i class="fa-solid fa-check"></i> 1 Burger Fruits de Mer</li>
+            <li><i class="fa-solid fa-check"></i> Frites Deluxe</li>
+            <li><i class="fa-solid fa-check"></i> Milkshake Spécial</li>
+          </ul>
+          <div class="combo-price-row">
+            <div>
+              <span class="combo-old-price">4,100 HTG</span>
+              <span class="combo-price">3,650 HTG</span>
+            </div>
+            <button class="btn-add"><i class="fa-solid fa-plus"></i> Commander</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <i class="fa-solid fa-fire-flame-curved"></i>
+        <span>Burger<em>Leo</em></span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="commandes.html">Carte</a></li>
+        <li><a href="promos.html">Offres</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>&copy; 2026 BurgerLeo. Tous droits réservés.</p>
+      <p>Conçu avec <i class="fa-solid fa-heart"></i> pour les amoureux du burger.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

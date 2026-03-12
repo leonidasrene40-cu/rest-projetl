@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boissons - BurgerLeo</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">
+      <i class="fa-solid fa-fire-flame-curved"></i>
+      <span>Burger<em>Leo</em></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="commandes.html">Commandes</a></li>
+      <li><a href="boissons.html" class="active">Boissons</a></li>
+      <li><a href="combos.html">Combos</a></li>
+      <li><a href="promos.html">Promos</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-outline-nav"><i class="fa-regular fa-circle-user"></i> Mon compte</button>
+      <a href="commandes.html"><button class="btn-cta-nav"><i class="fa-solid fa-bag-shopping"></i> Commander</button></a>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero-bg" style="background-image: url('img/bois-sodas.jpeg')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="page-eyebrow">
+        <i class="fa-solid fa-glass"></i>
+        Rafraîchissements
+      </div>
+      <h1>Nos Boissons</h1>
+      <p>Des boissons froides et chaudes pour accompagner vos repas</p>
+    </div>
+  </div>
+
+  <section class="boissons-section">
+    <div class="boissons-categories">
+      
+      <!-- SODAS -->
+      <div class="bois-cat">
+        <div class="bois-cat-header">
+          <div class="bois-cat-icon" style="background: rgba(200,16,46,0.1); color: var(--rouge);">
+            <i class="fa-solid fa-droplet"></i>
+          </div>
+          <h3>Sodas</h3>
+        </div>
+        <div>
+          <div class="bois-item">
+            <div class="bois-left">
+              <span class="bois-name">Coca Cola</span>
+              <span class="bois-desc">33cl</span>
+            </div>
+            <div class="bois-right">
+              <span class="bois-price">150 HTG</span>
+              <button class="btn-add-sm"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+          <div class="bois-item">
+            <div class="bois-left">
+              <span class="bois-name">Sprite</span>
+              <span class="bois-desc">33cl</span>
+            </div>
+            <div class="bois-right">
+              <span class="bois-price">150 HTG</span>
+              <button class="btn-add-sm"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+          <div class="bois-item">
+            <div class="bois-left">
+              <span class="bois-name">Fanta Tropical</span>
+              <span class="bois-desc">33cl</span>
+            </div>
+            <div class="bois-right">
+              <span class="bois-price">150 HTG</span>
+              <button class="btn-add-sm"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- JUS & SMOOTHIES -->
+      <div class="bois-cat">
+        <div class="bois-cat-header">
+          <div class="bois-cat-icon" style="background: rgba(247,183,49,0.2); color: #b87e0a;">
+            <i class="fa-solid fa-apple"></i>
+          </div>
+          <h3>Jus Naturels</h3>
+        </div>
+        <div>
+          <div class="bois-item">
+            <div class="bois-left">
+              <span class="bois-name">Orange Frais</span>
+              <span class="bois-desc">50cl</span>
+            </div>
+            <div class="bois-right">
+              <span class="bois-price">250 HTG</span>
+              <button class="btn-add-sm"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+          <div class="bois-item">
+            <div class="bois-left">
+              <span class="bois-name">Smoothie Fraise</span>
+              <span class="bois-desc">40cl</span>
+            </div>
+            <div class="bois-right">
+              <span class="bois-price">350 HTG</span>
+              <button class="btn-add-sm"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+          <div class="bois-item">
+            <div class="bois-left">
+              <span class="bois-name">Smoothie Mangue</span>
+              <span class="bois-desc">40cl</span>
+            </div>
+            <div class="bois-right">
+              <span class="bois-price">350 HTG</span>
+              <button class="btn-add-sm"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOISSONS CHAUDES -->
+      <div class="bois-cat">
+        <div class="bois-cat-header">
+          <div class="bois-cat-icon" style="background: rgba(45,138,78,0.1); color: #2d8a4e;">
+            <i class="fa-solid fa-mug-hot"></i>
+          </div>
+          <h3>Boissons Chaudes</h3>
+        </div>
+        <div>
+          <div class="bois-item">
+            <div class="bois-left">
+              <span class="bois-name">Café Espresso</span>
+              <span class="bois-desc">Petit</span>
+            </div>
+            <div class="bois-right">
+              <span class="bois-price">200 HTG</span>
+              <button class="btn-add-sm"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+          <div class="bois-item">
+            <div class="bois-left">
+              <span class="bois-name">Café Latte</span>
+              <span class="bois-desc">Grand</span>
+            </div>
+            <div class="bois-right">
+              <span class="bois-price">300 HTG</span>
+              <button class="btn-add-sm"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+          <div class="bois-item">
+            <div class="bois-left">
+              <span class="bois-name">Chocolat Chaud</span>
+              <span class="bois-desc">Grand</span>
+            </div>
+            <div class="bois-right">
+              <span class="bois-price">300 HTG</span>
+              <button class="btn-add-sm"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MILKSHAKES & SUNDAES -->
+      <div class="bois-cat">
+        <div class="bois-cat-header">
+          <div class="bois-cat-icon" style="background: rgba(200,16,46,0.1); color: var(--rouge);">
+            <i class="fa-solid fa-ice-cream"></i>
+          </div>
+          <h3>Milkshakes & Sundaes</h3>
+        </div>
+        <div>
+          <div class="bois-item">
+            <div class="bois-left">
+              <span class="bois-name">Milkshake Vanille</span>
+              <span class="bois-desc">50cl</span>
+            </div>
+            <div class="bois-right">
+              <span class="bois-price">400 HTG</span>
+              <button class="btn-add-sm"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+          <div class="bois-item">
+            <div class="bois-left">
+              <span class="bois-name">Milkshake Chocolat</span>
+              <span class="bois-desc">50cl</span>
+            </div>
+            <div class="bois-right">
+              <span class="bois-price">450 HTG</span>
+              <button class="btn-add-sm"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+          <div class="bois-item">
+            <div class="bois-left">
+              <span class="bois-name">Sundae aux Noix</span>
+              <span class="bois-desc">Gourmand</span>
+            </div>
+            <div class="bois-right">
+              <span class="bois-price">500 HTG</span>
+              <button class="btn-add-sm"><i class="fa-solid fa-plus"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <i class="fa-solid fa-fire-flame-curved"></i>
+        <span>Burger<em>Leo</em></span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="commandes.html">Carte</a></li>
+        <li><a href="promos.html">Offres</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>&copy; 2026 BurgerLeo. Tous droits réservés.</p>
+      <p>Conçu avec <i class="fa-solid fa-heart"></i> pour les amoureux du burger.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
